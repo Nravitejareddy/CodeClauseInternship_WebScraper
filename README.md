@@ -40,3 +40,10 @@ pip install requests beautifulsoup4 pandas openpyxl
 ```bash
 python scraper.py
 ```
+## 📸 Screenshots
+
+### 🔹 Terminal Output
+![input](screenshots/input.png)
+
+### 🔹 Excel File Output
+![output](screenshots/output.png)
