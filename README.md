@@ -18,3 +18,25 @@ Make sure the following files are present in the same folder:
 scraper.py
 Quotes_20251229_213025.xlsx
 ```
+## ⚙️ Technologies Used
+- Python  
+- Requests  
+- BeautifulSoup  
+- Pandas  
+- OpenPyXL  
+
+## 📦 Required Libraries
+Install the required Python libraries before running the project:
+
+```cmd
+pip install requests beautifulsoup4 pandas openpyxl
+```
+## ▶️ How to Run
+
+1. Open **Command Prompt** / **Terminal**
+2. Navigate to the project directory
+3. Run the following command:
+
+   ```bash
+   python scraper.py
+   ```
