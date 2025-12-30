@@ -37,6 +37,6 @@ pip install requests beautifulsoup4 pandas openpyxl
 2. Navigate to the project directory
 3. Run the following command:
 
-   ```bash
-   python scraper.py
-   ```
+```bash
+python scraper.py
+```
